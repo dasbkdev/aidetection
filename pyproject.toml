@@ -1,0 +1,36 @@
+[tool.poetry]
+package-mode = false
+name = "violence-detection"
+version = "0.1.0"
+description = "Violence detection in video using R3D-18"
+authors = ["dev"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+torch = {version = "^2.2.0", source = "pytorch"}
+torchvision = {version = "^0.17.0", source = "pytorch"}
+opencv-python = "^4.9.0"
+numpy = "^1.26.0"
+safetensors = "^0.4.2"
+tqdm = "^4.66.0"
+scikit-learn = "^1.4.0"
+matplotlib = "^3.8.0"
+seaborn = "^0.13.0"
+yt-dlp = "^2024.3.10"
+
+[tool.poetry.group.dev.dependencies]
+ipykernel = "^6.29.0"
+
+[[tool.poetry.source]]
+name = "pytorch"
+url = "https://download.pytorch.org/whl/cu121"
+priority = "explicit"
+
+[[tool.poetry.source]]
+name = "PyPI"
+priority = "primary"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
